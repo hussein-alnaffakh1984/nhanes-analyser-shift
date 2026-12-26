@@ -1,0 +1,13 @@
+comparison,outcome,max_std_diff_before,max_std_diff_after,effective_n,n
+change1,diabetes,0.494,0.01,6022,7905
+change1,hypertension,0.49,0.011,6213,8138
+change1,kidney,0.49,0.011,6218,8150
+change2,diabetes,0.501,0.022,3521,5414
+change2,hypertension,0.503,0.022,3644,5608
+change2,kidney,0.502,0.022,3634,5611
+control1,diabetes,0.137,0.013,5060,5381
+control1,hypertension,0.141,0.014,5212,5542
+control1,kidney,0.14,0.014,5211,5546
+control2,diabetes,0.152,0.023,4848,5185
+control2,hypertension,0.152,0.024,4959,5304
+control2,kidney,0.152,0.024,4964,5309

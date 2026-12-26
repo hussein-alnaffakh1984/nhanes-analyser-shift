@@ -19,3 +19,14 @@ Recorded 26 December 2026.
 **Not done yet**
 
 6. FIB-4 with liver stiffness (needs the NHANES elastography files); calibration plots.
+
+## Exploratory analysis added after the primary results
+
+7. *Adjustment for population differences* (`exploratory_population_adjustment.py`). Validation participants were weighted to resemble the development participants in age, sex, race/ethnicity, diabetes, hypertension, fasting time and half-year of examination (largest standardised difference after weighting 0.024). Mean ln ratio, three outcomes and four models:
+
+| Change | Simulated | Observed | Observed, adjusted | Simulation error, adjusted |
+|---|---|---|---|---|
+| 2017 | -0.182 | -0.171 (-0.200 to -0.144) | -0.184 (-0.206 to -0.163) | 0.030 (0.019 to 0.053) |
+| 2021 | -0.122 | 0.090 (0.041 to 0.134) | 0.023 (-0.019 to 0.060) | 0.145 (0.103 to 0.184) |
+
+   The unadjusted rise in 2021 is largely explained by population differences. The loss of calibration predicted by the simulation was still not observed. A first version included exam session, which is missing for the whole 2021-2023 cycle; it did not balance the periods (largest standardised difference 1.0) and was replaced. Body weight, income and education are not in the data file and were not adjusted for.

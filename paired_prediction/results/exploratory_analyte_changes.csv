@@ -1,0 +1,31 @@
+comparison,analyte,paired,population_adjusted,lo,hi,paired_inside
+change1,Glucose,2.41,-2.11,-3.25,-0.99,False
+change1,Sodium,0.8,0.99,0.57,1.38,True
+change1,Potassium,-1.398,2.81,1.68,3.92,False
+change1,Chloride,-1.44,-2.32,-2.64,-1.99,False
+change1,Total CO2,1.74,1.9,0.9,3.0,True
+change1,Albumin,-4.42,-5.06,-5.61,-4.53,False
+change1,Total protein,0.36,0.01,-0.4,0.4,True
+change1,Calcium,-2.12,-1.3,-1.6,-1.0,False
+change1,Phosphate,-1.8,-4.62,-5.41,-3.92,False
+change1,Urate,2.37,-1.02,-2.04,-0.13,False
+change1,Cholesterol,-3.21,-3.13,-4.06,-2.15,True
+change1,Triglycerides,13.44,-6.13,-9.15,-3.38,False
+change1,ALT,-15.46,-10.65,-13.05,-8.45,False
+change1,AST,-18.03,-14.27,-16.12,-12.32,False
+change1,ALP,9.74,14.99,13.42,16.51,False
+change2,Glucose,4.31,2.83,1.34,4.8,True
+change2,Sodium,0.6,-0.83,-1.22,-0.45,False
+change2,Potassium,2.69,-0.47,-1.67,0.75,False
+change2,Chloride,-0.8,0.11,-0.28,0.45,False
+change2,Total CO2,-7.65,-4.05,-5.71,-2.72,False
+change2,Albumin,1.48,0.08,-0.82,1.0,False
+change2,Total protein,3.13,0.79,0.2,1.34,False
+change2,Calcium,0.84,1.25,0.77,1.76,True
+change2,Phosphate,-2.23,-0.78,-1.84,0.19,False
+change2,Urate,-0.04,-3.37,-4.6,-2.09,False
+change2,Cholesterol,0.61,0.68,-0.92,2.42,True
+change2,Triglycerides,2.22,-5.5,-8.22,-2.6,False
+change2,ALT,6.96,-0.7,-4.31,2.99,False
+change2,AST,0.59,2.89,-0.11,5.63,True
+change2,ALP,9.68,8.02,6.24,9.89,True
