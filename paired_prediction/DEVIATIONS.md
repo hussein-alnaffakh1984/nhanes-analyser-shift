@@ -64,3 +64,5 @@ Elastography files were obtained from CDC. Results: `results/fib4.csv`.
 | Adjusted for population differences | 0.095 (0.067 to 0.129) | -0.116 (-0.125 to -0.069) |
 
 Mean absolute change in the controls: 0.073 and 0.063 (unadjusted). The 2021 change (0.080) is not clearly larger, so by section 9 of the plan it cannot be attributed to the analyser. The statement in item 9 that agreement would show the simulation method to be adequate is withdrawn.
+
+12. *Sensitivity to each analyte* (`analyte_sensitivity.py`), exploratory, added 27 December 2026. A relative bias of +1% and -1% is applied to one analyte at a time in the held-out development folds and the change in O/E is recorded for every outcome and model type (mean of the two directions, expressed per +1%). For sodium and AST the change caused by the paired-sample difference of 2017 (+0.8% and -18.0%) is given as well. The idea and the direction of the result for a kidney function model were known from the earlier manuscript.
