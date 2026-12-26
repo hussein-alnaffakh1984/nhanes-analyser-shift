@@ -16,9 +16,7 @@ Recorded 26 December 2026.
 
 5. When the observed and simulated changes have opposite signs, the gain depends only on the simulated value. Its interval for 2021 is therefore artificially narrow. The simulation error, 0.213 (0.167 to 0.254), describes the uncertainty better.
 
-**Not done yet**
-
-6. Calibration plots.
+6. Calibration plots are in `figures/FigureS1.png`.
 
 ## Secondary analysis 6 (FIB-4), completed 26 December 2026
 
