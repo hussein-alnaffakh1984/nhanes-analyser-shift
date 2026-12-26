@@ -44,3 +44,13 @@ Elastography files were obtained from CDC. Results: `results/fib4.csv`.
 
 - Item 9: with population changes the simulation error was 0.023 (0.015 to 0.042) for 2017 and 0.023 (0.010 to 0.042) for 2021, against 0.034 and 0.118 with paired-sample differences. In split halves, population changes were closer in 14 of 20 and 20 of 20 half-samples.
 - Item 10: mean absolute ln(O/E) without correction, with paired-sample conversion and with 100, 500 and 1,000 local participants: 2017, 0.183, 0.103, 0.166, 0.074, 0.052; 2021, 0.079, 0.091, 0.169, 0.074, 0.056. The interval for the difference between no correction and paired-sample conversion was added after the first run: 2017, 0.081 (0.049 to 0.107); 2021, -0.012 (-0.046 to 0.030).
+
+## Correction of the primary measure (defined 26 December 2026, after all results above)
+
+11. *Error in the planned measure.* The plan divided O/E of the laboratory model by O/E of the age-sex model in the same participants. The number of observed cases is the same in both and cancels, so the planned "observed ratio" is the change in mean predicted risk of the laboratory model relative to the age-sex model. It does not measure calibration: replacing every outcome by random values leaves it unchanged. Items 7 and 9 have the same limitation, and the comparison in item 9 is close to circular.
+    - **New main measure:** change in ln(O/E) of the laboratory model itself, validation period minus cross-validated development data (`corrected_measure.py`). Errors and gain are defined as in the plan. Unadjusted (1,000 replicates), survey-weighted (1,000) and weighted for population differences with the full set of variables (500), for both changes and both controls.
+    - **The planned measure is still reported**, named "change in expected risk relative to an age-sex model".
+    - **Item 9 is kept only as a description** and is repeated in the two control periods.
+    - **Item 10 (corrections) uses O/E and is not affected.** It is extended with local samples drawn from few sampling units, the expected number of cases, the share of samples in which the error is smaller than without correction, re-estimation of intercept and slope, and conversion with the adjusted population change of each analyte (weights estimated without the outcome in question).
+    - **Table 3** is extended with the change in the mean expected from the CDC equations, because a mean percentage difference and a change in the mean are not the same quantity.
+    - When this was written, the unadjusted results of the new measure were known (gain 0.086 for 2017 and -0.019 for 2021), as were parts of the adjusted results and logistic-model checks of the extended corrections.
