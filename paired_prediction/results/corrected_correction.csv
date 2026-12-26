@@ -1,0 +1,185 @@
+comparison,outcome,correction,error,minus_none,design,n,cases,better_pct,better_than_paired_pct
+change1,three outcomes,none,0.183 (0.151 to 0.218),,,,,,
+change1,three outcomes,paired,0.103 (0.079 to 0.129),-0.081 (-0.107 to -0.049),,,,,
+change1,three outcomes,population,0.099 (0.074 to 0.125),-0.084 (-0.111 to -0.060),,,,,
+change1,three outcomes,intercept,0.156 (0.044 to 0.333),,random,100.0,20.0,68.0,27.0
+change1,three outcomes,intercept and slope,0.158 (0.050 to 0.326),,random,100.0,20.0,68.0,25.0
+change1,three outcomes,intercept,0.113 (0.036 to 0.230),,random,200.0,40.0,89.0,50.0
+change1,three outcomes,intercept and slope,0.113 (0.037 to 0.236),,random,200.0,40.0,89.0,49.0
+change1,three outcomes,intercept,0.072 (0.023 to 0.144),,random,500.0,100.0,100.0,85.0
+change1,three outcomes,intercept and slope,0.071 (0.023 to 0.145),,random,500.0,100.0,100.0,85.0
+change1,three outcomes,intercept,0.052 (0.016 to 0.108),,random,1000.0,199.0,100.0,96.0
+change1,three outcomes,intercept and slope,0.051 (0.016 to 0.107),,random,1000.0,199.0,100.0,97.0
+change1,three outcomes,intercept,0.041 (0.012 to 0.092),,random,2000.0,398.0,100.0,99.0
+change1,three outcomes,intercept and slope,0.041 (0.011 to 0.091),,random,2000.0,398.0,100.0,99.0
+change1,three outcomes,intercept,0.192 (0.049 to 0.537),,clustered,100.0,20.0,53.0,18.0
+change1,three outcomes,intercept and slope,0.199 (0.052 to 0.511),,clustered,100.0,20.0,53.0,18.0
+change1,three outcomes,intercept,0.129 (0.047 to 0.298),,clustered,200.0,40.0,86.0,40.0
+change1,three outcomes,intercept and slope,0.127 (0.042 to 0.284),,clustered,200.0,40.0,84.0,40.0
+change1,three outcomes,intercept,0.084 (0.029 to 0.164),,clustered,500.0,100.0,99.0,72.0
+change1,three outcomes,intercept and slope,0.083 (0.029 to 0.159),,clustered,500.0,100.0,99.0,73.0
+change1,three outcomes,intercept,0.062 (0.019 to 0.121),,clustered,1000.0,199.0,100.0,92.0
+change1,three outcomes,intercept and slope,0.062 (0.020 to 0.120),,clustered,1000.0,199.0,100.0,93.0
+change1,three outcomes,intercept,0.047 (0.016 to 0.087),,clustered,2000.0,399.0,100.0,99.0
+change1,three outcomes,intercept and slope,0.046 (0.016 to 0.085),,clustered,2000.0,399.0,100.0,100.0
+change1,diabetes,none,0.093 (0.069 to 0.127),,,,,,
+change1,diabetes,paired,0.138 (0.092 to 0.180),0.045 (-0.035 to 0.109),,,,,
+change1,diabetes,population,0.106 (0.061 to 0.148),0.013 (-0.065 to 0.077),,,,,
+change1,diabetes,intercept,0.141 (0.018 to 0.394),,random,100.0,15.0,41.0,56.0
+change1,diabetes,intercept and slope,0.142 (0.020 to 0.390),,random,100.0,15.0,40.0,56.0
+change1,diabetes,intercept,0.100 (0.013 to 0.271),,random,200.0,31.0,53.0,74.0
+change1,diabetes,intercept and slope,0.099 (0.013 to 0.265),,random,200.0,31.0,54.0,75.0
+change1,diabetes,intercept,0.068 (0.010 to 0.177),,random,500.0,76.0,74.0,91.0
+change1,diabetes,intercept and slope,0.068 (0.010 to 0.180),,random,500.0,76.0,75.0,91.0
+change1,diabetes,intercept,0.049 (0.005 to 0.130),,random,1000.0,151.0,87.0,98.0
+change1,diabetes,intercept and slope,0.048 (0.006 to 0.130),,random,1000.0,151.0,88.0,98.0
+change1,diabetes,intercept,0.038 (0.005 to 0.108),,random,2000.0,305.0,94.0,100.0
+change1,diabetes,intercept and slope,0.038 (0.005 to 0.105),,random,2000.0,305.0,94.0,100.0
+change1,diabetes,intercept,0.152 (0.022 to 0.465),,clustered,100.0,16.0,42.0,58.0
+change1,diabetes,intercept and slope,0.152 (0.023 to 0.450),,clustered,100.0,16.0,40.0,56.0
+change1,diabetes,intercept,0.099 (0.015 to 0.343),,clustered,200.0,30.0,61.0,73.0
+change1,diabetes,intercept and slope,0.097 (0.017 to 0.332),,clustered,200.0,30.0,61.0,75.0
+change1,diabetes,intercept,0.067 (0.012 to 0.191),,clustered,500.0,76.0,74.0,91.0
+change1,diabetes,intercept and slope,0.066 (0.012 to 0.184),,clustered,500.0,76.0,76.0,91.0
+change1,diabetes,intercept,0.052 (0.008 to 0.131),,clustered,1000.0,151.0,87.0,98.0
+change1,diabetes,intercept and slope,0.051 (0.009 to 0.127),,clustered,1000.0,151.0,88.0,98.0
+change1,diabetes,intercept,0.040 (0.007 to 0.107),,clustered,2000.0,305.0,94.0,99.0
+change1,diabetes,intercept and slope,0.039 (0.006 to 0.103),,clustered,2000.0,305.0,95.0,100.0
+change1,hypertension,none,0.137 (0.104 to 0.171),,,,,,
+change1,hypertension,paired,0.013 (0.003 to 0.047),-0.124 (-0.128 to -0.084),,,,,
+change1,hypertension,population,0.033 (0.009 to 0.067),-0.104 (-0.107 to -0.095),,,,,
+change1,hypertension,intercept,0.094 (0.008 to 0.278),,random,100.0,37.0,77.0,6.0
+change1,hypertension,intercept and slope,0.094 (0.007 to 0.278),,random,100.0,37.0,78.0,7.0
+change1,hypertension,intercept,0.064 (0.007 to 0.169),,random,200.0,74.0,92.0,10.0
+change1,hypertension,intercept and slope,0.064 (0.008 to 0.169),,random,200.0,74.0,92.0,9.0
+change1,hypertension,intercept,0.040 (0.004 to 0.117),,random,500.0,186.0,99.0,20.0
+change1,hypertension,intercept and slope,0.040 (0.005 to 0.116),,random,500.0,186.0,99.0,21.0
+change1,hypertension,intercept,0.031 (0.003 to 0.082),,random,1000.0,370.0,100.0,23.0
+change1,hypertension,intercept and slope,0.031 (0.003 to 0.082),,random,1000.0,370.0,100.0,23.0
+change1,hypertension,intercept,0.023 (0.002 to 0.063),,random,2000.0,742.0,100.0,36.0
+change1,hypertension,intercept and slope,0.023 (0.002 to 0.063),,random,2000.0,742.0,100.0,36.0
+change1,hypertension,intercept,0.131 (0.014 to 0.365),,clustered,100.0,37.0,58.0,2.0
+change1,hypertension,intercept and slope,0.132 (0.014 to 0.365),,clustered,100.0,37.0,59.0,2.0
+change1,hypertension,intercept,0.095 (0.009 to 0.267),,clustered,200.0,74.0,75.0,6.0
+change1,hypertension,intercept and slope,0.095 (0.010 to 0.281),,clustered,200.0,74.0,75.0,7.0
+change1,hypertension,intercept,0.066 (0.007 to 0.181),,clustered,500.0,186.0,89.0,9.0
+change1,hypertension,intercept and slope,0.066 (0.007 to 0.183),,clustered,500.0,186.0,89.0,11.0
+change1,hypertension,intercept,0.048 (0.004 to 0.126),,clustered,1000.0,370.0,99.0,16.0
+change1,hypertension,intercept and slope,0.048 (0.004 to 0.129),,clustered,1000.0,370.0,99.0,18.0
+change1,hypertension,intercept,0.037 (0.004 to 0.098),,clustered,2000.0,743.0,99.0,21.0
+change1,hypertension,intercept and slope,0.037 (0.004 to 0.100),,clustered,2000.0,743.0,100.0,22.0
+change1,kidney,none,0.320 (0.251 to 0.394),,,,,,
+change1,kidney,paired,0.157 (0.088 to 0.229),-0.163 (-0.171 to -0.156),,,,,
+change1,kidney,population,0.159 (0.090 to 0.230),-0.161 (-0.170 to -0.153),,,,,
+change1,kidney,intercept,0.233 (0.026 to 0.690),,random,100.0,8.0,75.0,41.0
+change1,kidney,intercept and slope,0.237 (0.028 to 0.691),,random,100.0,8.0,72.0,41.0
+change1,kidney,intercept,0.175 (0.021 to 0.511),,random,200.0,15.0,88.0,55.0
+change1,kidney,intercept and slope,0.176 (0.022 to 0.519),,random,200.0,15.0,87.0,55.0
+change1,kidney,intercept,0.106 (0.014 to 0.305),,random,500.0,37.0,98.0,78.0
+change1,kidney,intercept and slope,0.106 (0.012 to 0.301),,random,500.0,37.0,98.0,79.0
+change1,kidney,intercept,0.075 (0.009 to 0.224),,random,1000.0,74.0,99.0,90.0
+change1,kidney,intercept and slope,0.075 (0.008 to 0.226),,random,1000.0,74.0,99.0,91.0
+change1,kidney,intercept,0.062 (0.007 to 0.173),,random,2000.0,148.0,100.0,96.0
+change1,kidney,intercept and slope,0.062 (0.007 to 0.173),,random,2000.0,148.0,100.0,96.0
+change1,kidney,intercept,0.292 (0.033 to 1.287),,clustered,100.0,7.0,68.0,39.0
+change1,kidney,intercept and slope,0.313 (0.036 to 1.336),,clustered,100.0,7.0,66.0,40.0
+change1,kidney,intercept,0.194 (0.030 to 0.571),,clustered,200.0,15.0,85.0,47.0
+change1,kidney,intercept and slope,0.189 (0.025 to 0.516),,clustered,200.0,15.0,86.0,48.0
+change1,kidney,intercept,0.119 (0.015 to 0.313),,clustered,500.0,37.0,98.0,71.0
+change1,kidney,intercept and slope,0.118 (0.016 to 0.295),,clustered,500.0,37.0,98.0,71.0
+change1,kidney,intercept,0.086 (0.010 to 0.222),,clustered,1000.0,74.0,100.0,87.0
+change1,kidney,intercept and slope,0.086 (0.011 to 0.221),,clustered,1000.0,74.0,100.0,87.0
+change1,kidney,intercept,0.063 (0.008 to 0.166),,clustered,2000.0,150.0,100.0,97.0
+change1,kidney,intercept and slope,0.063 (0.009 to 0.167),,clustered,2000.0,150.0,100.0,96.0
+change2,three outcomes,none,0.079 (0.057 to 0.114),,,,,,
+change2,three outcomes,paired,0.091 (0.071 to 0.120),0.012 (-0.030 to 0.046),,,,,
+change2,three outcomes,population,0.060 (0.037 to 0.091),-0.019 (-0.028 to -0.017),,,,,
+change2,three outcomes,intercept,0.169 (0.050 to 0.369),,random,100.0,19.0,11.0,17.0
+change2,three outcomes,intercept and slope,0.170 (0.052 to 0.378),,random,100.0,19.0,9.0,16.0
+change2,three outcomes,intercept,0.115 (0.033 to 0.237),,random,200.0,39.0,29.0,39.0
+change2,three outcomes,intercept and slope,0.115 (0.034 to 0.239),,random,200.0,39.0,29.0,39.0
+change2,three outcomes,intercept,0.073 (0.024 to 0.158),,random,500.0,98.0,61.0,71.0
+change2,three outcomes,intercept and slope,0.073 (0.023 to 0.155),,random,500.0,98.0,61.0,72.0
+change2,three outcomes,intercept,0.057 (0.018 to 0.117),,random,1000.0,194.0,82.0,89.0
+change2,three outcomes,intercept and slope,0.057 (0.018 to 0.116),,random,1000.0,194.0,82.0,90.0
+change2,three outcomes,intercept,0.044 (0.014 to 0.087),,random,2000.0,389.0,94.0,98.0
+change2,three outcomes,intercept and slope,0.044 (0.015 to 0.087),,random,2000.0,389.0,94.0,98.0
+change2,three outcomes,intercept,0.210 (0.061 to 0.491),,clustered,100.0,20.0,7.0,10.0
+change2,three outcomes,intercept and slope,0.208 (0.060 to 0.457),,clustered,100.0,20.0,6.0,9.0
+change2,three outcomes,intercept,0.163 (0.061 to 0.414),,clustered,200.0,39.0,7.0,14.0
+change2,three outcomes,intercept and slope,0.160 (0.065 to 0.375),,clustered,200.0,39.0,7.0,12.0
+change2,three outcomes,intercept,0.102 (0.033 to 0.226),,clustered,500.0,98.0,37.0,48.0
+change2,three outcomes,intercept and slope,0.101 (0.033 to 0.221),,clustered,500.0,98.0,37.0,49.0
+change2,three outcomes,intercept,0.080 (0.021 to 0.171),,clustered,1000.0,195.0,56.0,66.0
+change2,three outcomes,intercept and slope,0.079 (0.022 to 0.169),,clustered,1000.0,195.0,57.0,67.0
+change2,three outcomes,intercept,0.063 (0.018 to 0.143),,clustered,2000.0,390.0,76.0,84.0
+change2,three outcomes,intercept and slope,0.062 (0.018 to 0.140),,clustered,2000.0,390.0,78.0,84.0
+change2,diabetes,none,0.114 (0.056 to 0.181),,,,,,
+change2,diabetes,paired,0.108 (0.093 to 0.144),-0.006 (-0.077 to 0.088),,,,,
+change2,diabetes,population,0.060 (0.009 to 0.125),-0.054 (-0.057 to -0.049),,,,,
+change2,diabetes,intercept,0.153 (0.022 to 0.444),,random,100.0,14.0,46.0,43.0
+change2,diabetes,intercept and slope,0.152 (0.021 to 0.447),,random,100.0,14.0,46.0,44.0
+change2,diabetes,intercept,0.100 (0.014 to 0.272),,random,200.0,28.0,64.0,61.0
+change2,diabetes,intercept and slope,0.101 (0.014 to 0.276),,random,200.0,28.0,64.0,61.0
+change2,diabetes,intercept,0.068 (0.007 to 0.189),,random,500.0,70.0,83.0,79.0
+change2,diabetes,intercept and slope,0.069 (0.009 to 0.190),,random,500.0,70.0,83.0,79.0
+change2,diabetes,intercept,0.050 (0.007 to 0.139),,random,1000.0,140.0,94.0,93.0
+change2,diabetes,intercept and slope,0.050 (0.008 to 0.137),,random,1000.0,140.0,94.0,93.0
+change2,diabetes,intercept,0.041 (0.005 to 0.111),,random,2000.0,280.0,95.0,97.0
+change2,diabetes,intercept and slope,0.041 (0.005 to 0.110),,random,2000.0,280.0,95.0,96.0
+change2,diabetes,intercept,0.184 (0.022 to 0.549),,clustered,100.0,14.0,39.0,36.0
+change2,diabetes,intercept and slope,0.179 (0.025 to 0.546),,clustered,100.0,14.0,37.0,36.0
+change2,diabetes,intercept,0.141 (0.020 to 0.465),,clustered,200.0,29.0,48.0,45.0
+change2,diabetes,intercept and slope,0.136 (0.021 to 0.423),,clustered,200.0,29.0,53.0,50.0
+change2,diabetes,intercept,0.101 (0.012 to 0.279),,clustered,500.0,71.0,65.0,59.0
+change2,diabetes,intercept and slope,0.098 (0.012 to 0.261),,clustered,500.0,71.0,66.0,61.0
+change2,diabetes,intercept,0.076 (0.009 to 0.203),,clustered,1000.0,141.0,81.0,75.0
+change2,diabetes,intercept and slope,0.074 (0.010 to 0.196),,clustered,1000.0,141.0,82.0,76.0
+change2,diabetes,intercept,0.059 (0.006 to 0.162),,clustered,2000.0,280.0,87.0,84.0
+change2,diabetes,intercept and slope,0.058 (0.006 to 0.155),,clustered,2000.0,280.0,87.0,85.0
+change2,hypertension,none,0.076 (0.033 to 0.124),,,,,,
+change2,hypertension,paired,0.043 (0.021 to 0.089),-0.034 (-0.037 to -0.010),,,,,
+change2,hypertension,population,0.065 (0.022 to 0.112),-0.011 (-0.013 to -0.010),,,,,
+change2,hypertension,intercept,0.093 (0.008 to 0.270),,random,100.0,36.0,50.0,28.0
+change2,hypertension,intercept and slope,0.093 (0.009 to 0.267),,random,100.0,36.0,50.0,29.0
+change2,hypertension,intercept,0.069 (0.007 to 0.195),,random,200.0,73.0,61.0,36.0
+change2,hypertension,intercept and slope,0.069 (0.007 to 0.194),,random,200.0,73.0,62.0,38.0
+change2,hypertension,intercept,0.041 (0.004 to 0.118),,random,500.0,183.0,86.0,60.0
+change2,hypertension,intercept and slope,0.041 (0.004 to 0.118),,random,500.0,183.0,86.0,60.0
+change2,hypertension,intercept,0.034 (0.003 to 0.093),,random,1000.0,363.0,91.0,68.0
+change2,hypertension,intercept and slope,0.034 (0.004 to 0.094),,random,1000.0,363.0,91.0,67.0
+change2,hypertension,intercept,0.025 (0.003 to 0.066),,random,2000.0,730.0,97.0,82.0
+change2,hypertension,intercept and slope,0.025 (0.002 to 0.065),,random,2000.0,730.0,97.0,82.0
+change2,hypertension,intercept,0.123 (0.010 to 0.326),,clustered,100.0,37.0,37.0,21.0
+change2,hypertension,intercept and slope,0.121 (0.011 to 0.323),,clustered,100.0,37.0,37.0,21.0
+change2,hypertension,intercept,0.103 (0.010 to 0.258),,clustered,200.0,73.0,47.0,28.0
+change2,hypertension,intercept and slope,0.102 (0.010 to 0.265),,clustered,200.0,73.0,46.0,27.0
+change2,hypertension,intercept,0.069 (0.006 to 0.187),,clustered,500.0,182.0,62.0,34.0
+change2,hypertension,intercept and slope,0.069 (0.006 to 0.186),,clustered,500.0,182.0,62.0,33.0
+change2,hypertension,intercept,0.052 (0.005 to 0.141),,clustered,1000.0,365.0,77.0,48.0
+change2,hypertension,intercept and slope,0.052 (0.005 to 0.144),,clustered,1000.0,365.0,76.0,48.0
+change2,hypertension,intercept,0.042 (0.003 to 0.115),,clustered,2000.0,730.0,87.0,58.0
+change2,hypertension,intercept and slope,0.041 (0.003 to 0.114),,clustered,2000.0,730.0,87.0,59.0
+change2,kidney,none,0.046 (0.025 to 0.137),,,,,,
+change2,kidney,paired,0.124 (0.048 to 0.211),0.077 (-0.004 to 0.081),,,,,
+change2,kidney,population,0.055 (0.020 to 0.143),0.009 (-0.016 to 0.012),,,,,
+change2,kidney,intercept,0.263 (0.031 to 0.775),,random,100.0,8.0,8.0,29.0
+change2,kidney,intercept and slope,0.264 (0.031 to 0.843),,random,100.0,8.0,9.0,29.0
+change2,kidney,intercept,0.175 (0.022 to 0.547),,random,200.0,16.0,16.0,43.0
+change2,kidney,intercept and slope,0.175 (0.020 to 0.529),,random,200.0,16.0,17.0,43.0
+change2,kidney,intercept,0.110 (0.013 to 0.307),,random,500.0,40.0,27.0,64.0
+change2,kidney,intercept and slope,0.110 (0.013 to 0.304),,random,500.0,40.0,26.0,64.0
+change2,kidney,intercept,0.086 (0.010 to 0.229),,random,1000.0,79.0,35.0,76.0
+change2,kidney,intercept and slope,0.086 (0.010 to 0.228),,random,1000.0,79.0,34.0,74.0
+change2,kidney,intercept,0.067 (0.007 to 0.176),,random,2000.0,159.0,48.0,86.0
+change2,kidney,intercept and slope,0.067 (0.007 to 0.175),,random,2000.0,159.0,49.0,86.0
+change2,kidney,intercept,0.322 (0.033 to 0.979),,clustered,100.0,8.0,6.0,27.0
+change2,kidney,intercept and slope,0.323 (0.033 to 0.859),,clustered,100.0,8.0,5.0,24.0
+change2,kidney,intercept,0.245 (0.025 to 0.835),,clustered,200.0,16.0,12.0,33.0
+change2,kidney,intercept and slope,0.243 (0.028 to 0.730),,clustered,200.0,16.0,12.0,32.0
+change2,kidney,intercept,0.136 (0.014 to 0.398),,clustered,500.0,40.0,22.0,52.0
+change2,kidney,intercept and slope,0.137 (0.012 to 0.402),,clustered,500.0,40.0,21.0,52.0
+change2,kidney,intercept,0.112 (0.012 to 0.314),,clustered,1000.0,80.0,28.0,61.0
+change2,kidney,intercept and slope,0.111 (0.010 to 0.318),,clustered,1000.0,80.0,28.0,62.0
+change2,kidney,intercept,0.087 (0.010 to 0.235),,clustered,2000.0,160.0,36.0,75.0
+change2,kidney,intercept and slope,0.086 (0.010 to 0.235),,clustered,2000.0,160.0,37.0,75.0

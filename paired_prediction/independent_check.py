@@ -14,7 +14,8 @@ for nm,dv,vl,S in (('change1',['2011-2012','2013-2014','2015-2016'],'2017-2020',
         obs=(v[o].sum()/m1.predict(Z(v,A1)).sum())/(v[o].sum()/m0.predict(Z(v,A0)).sum())
         s=a.copy()
         for k,p in S.items():s[k+'_si']*=1+p/100
-        print(nm,o,'observed %.3f simulated %.3f'%(obs,m1.predict(Z(a,A1)).sum()/m1.predict(Z(s,A1)).sum()))
+        true=(v[o].sum()/m1.predict(Z(v,A1)).sum())/(a[o].sum()/m1.predict(Z(a,A1)).sum())   # change in O/E of the laboratory model itself (DEVIATIONS.md, item 11)
+        print(nm,o,'O/E change %.3f, relative to age-sex model %.3f, simulated %.3f'%(true,obs,m1.predict(Z(a,A1)).sum()/m1.predict(Z(s,A1)).sum()))
 print('\nMean change adjusted for age and sex, % vs paired %')
 import statsmodels.formula.api as smf
 rows=[]

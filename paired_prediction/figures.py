@@ -10,7 +10,7 @@ def letter(ax, s, dx=-.02, dy=1.03): ax.text(dx, dy, s, transform=ax.transAxes, 
 def tri(s): a, r = s.split(" (", 1); lo, hi = r.rstrip(")").split(" to "); return float(a), float(lo), float(hi)
 
 def fig1():
-    a = pd.read_csv(RES + "all_combinations.csv"); a = a[a.weights == "unweighted"]
+    a = pd.read_csv(RES + "corrected_measure_combinations.csv").rename(columns=dict(lo="obs_lo", hi="obs_hi")); a = a[a.analysis == "unadjusted"]
     fig, axs = plt.subplots(1, 2, figsize=(7.1, 4.1), sharey=True, sharex=True)
     for ax, c, t, l in zip(axs, ("change1", "change2"), ("2017: DxC to Cobas 6000", "2021: Cobas 6000 to Cobas 8000"), "ab"):
         y, yt, yl = 0, [], []
@@ -23,22 +23,21 @@ def fig1():
                 yt.append(y); yl.append(MOD[m]); y -= 1
             y -= .8
         ax.axvline(1, color=GR, lw=.8, ls=(0, (4, 3)), zorder=0); ax.set_xscale("log"); ax.set_xticks([.7, .8, .9, 1, 1.1, 1.2]); ax.set_xticklabels(["0.7", "0.8", "0.9", "1.0", "1.1", "1.2"]); ax.minorticks_off()
-        ax.set_xlim(.68, 1.31); ax.set_yticks(yt); ax.set_yticklabels(yl); ax.set_title(t, loc="left"); ax.set_xlabel("Change in observed/expected ratio (1 = no change)"); letter(ax, l)
+        ax.set_xlim(.62, 1.27); ax.set_yticks(yt); ax.set_yticklabels(yl); ax.set_title(t, loc="left"); ax.set_xlabel("Change in observed/expected ratio (1 = no change)"); letter(ax, l)
         ax.tick_params(axis="y", length=0)
     for k, o in enumerate(OC): axs[0].text(-.27, -1.5 - k * 4.8, OC[o], transform=axs[0].get_yaxis_transform(), rotation=90, ha="center", va="center")
     h, l = axs[0].get_legend_handles_labels(); fig.legend(h[::-1], l[::-1], loc="lower center", ncol=2, bbox_to_anchor=(.56, 0)); fig.subplots_adjust(left=.17, right=.985, top=.93, bottom=.185, wspace=.07)
     return fig
 
 def fig2():
-    s = pd.read_csv(RES + "summary.csv"); s = s[(s.weights == "unweighted") & s.set.str.startswith("primary")].set_index("comparison")
-    e = [pd.read_csv(RES + f"exploratory_population_adjustment{t}.csv").query("outcome == 'all three'").set_index("comparison") for t in ("", "_full")]
-    rows = ["No adjustment", "Demographic and\nclinical variables", "Also BMI, income\nand education"]
+    s = pd.read_csv(RES + "corrected_measure.csv"); s = s[s.outcome == "three outcomes"].set_index(["analysis", "comparison"])
+    rows = ["Main analysis", "Survey-weighted", "Adjusted for\npopulation differences"]; how = ("unadjusted", "survey-weighted", "adjusted")
     fig, axs = plt.subplots(1, 2, figsize=(7.1, 2.35), sharey=True, sharex=True)
     for ax, c, t, l in zip(axs, ("change1", "change2"), ("2017", "2021"), "ab"):
-        v = [tri(s.loc[c, "mean_signed_ln_observed"]), tri(e[0].loc[c, "ln_observed_adjusted"]), tri(e[1].loc[c, "ln_observed_adjusted"])]; sm = np.exp(tri(s.loc[c, "mean_signed_ln_simulated"])[0])
+        v = [tri(s.loc[(k, c), "ln_observed"]) for k in how]; sm = np.exp(tri(s.loc[("unadjusted", c), "ln_simulated"])[0])
         for i, x in enumerate(np.exp(v)): ax.errorbar(x[0], -i, xerr=[[x[0] - x[1]], [x[2] - x[0]]], fmt="o", ms=5, color=OBS, lw=1.1, label="Observed (95% CI)" if i == 0 else None)
         ax.axvline(sm, color=SIM, lw=1.6, label="Simulated from paired samples"); ax.axvline(1, color=GR, lw=.8, ls=(0, (4, 3)))
-        ax.set_yticks([0, -1, -2]); ax.set_yticklabels(rows); ax.set_ylim(-2.5, .5); ax.set_xscale("log"); ax.set_xticks([.8, .9, 1, 1.1]); ax.set_xticklabels(["0.8", "0.9", "1.0", "1.1"]); ax.minorticks_off(); ax.set_xlim(.78, 1.18)
+        ax.set_yticks([0, -1, -2]); ax.set_yticklabels(rows); ax.set_ylim(-2.5, .5); ax.set_xscale("log"); ax.set_xticks([.8, .9, 1, 1.1]); ax.set_xticklabels(["0.8", "0.9", "1.0", "1.1"]); ax.minorticks_off(); ax.set_xlim(.73, 1.17)
         ax.set_title(t, loc="left"); ax.set_xlabel("Change in observed/expected ratio (1 = no change)"); ax.tick_params(axis="y", length=0); letter(ax, l)
     h, l = axs[0].get_legend_handles_labels(); o = [l.index("Simulated from paired samples"), l.index("Observed (95% CI)")]
     fig.legend([h[i] for i in o], [l[i] for i in o], loc="lower center", ncol=2, bbox_to_anchor=(.57, 0)); fig.subplots_adjust(left=.17, right=.985, top=.9, bottom=.31, wspace=.07); return fig

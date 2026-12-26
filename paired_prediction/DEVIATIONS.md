@@ -54,3 +54,13 @@ Elastography files were obtained from CDC. Results: `results/fib4.csv`.
     - **Item 10 (corrections) uses O/E and is not affected.** It is extended with local samples drawn from few sampling units, the expected number of cases, the share of samples in which the error is smaller than without correction, re-estimation of intercept and slope, and conversion with the adjusted population change of each analyte (weights estimated without the outcome in question).
     - **Table 3** is extended with the change in the mean expected from the CDC equations, because a mean percentage difference and a change in the mean are not the same quantity.
     - When this was written, the unadjusted results of the new measure were known (gain 0.086 for 2017 and -0.019 for 2021), as were parts of the adjusted results and logistic-model checks of the extended corrections.
+
+**Results of item 11** (mean of three outcomes and four model types, ln scale)
+
+| Analysis | Gain 2017 | Gain 2021 |
+|---|---|---|
+| Unadjusted (main) | 0.086 (0.037 to 0.126) | -0.019 (-0.072 to 0.052) |
+| Survey-weighted | 0.091 (0.047 to 0.127) | -0.050 (-0.109 to 0.004) |
+| Adjusted for population differences | 0.095 (0.067 to 0.129) | -0.116 (-0.125 to -0.069) |
+
+Mean absolute change in the controls: 0.073 and 0.063 (unadjusted). The 2021 change (0.080) is not clearly larger, so by section 9 of the plan it cannot be attributed to the analyser. The statement in item 9 that agreement would show the simulation method to be adequate is withdrawn.
