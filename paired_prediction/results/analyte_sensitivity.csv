@@ -1,0 +1,361 @@
+comparison,model,outcome,analyte,paired_difference,pct_per_1,pct_paired
+change1,logistic,diabetes,Glucose,2.41,-1.8943,-4.4593
+change1,logistic,diabetes,Sodium,0.8,-7.5041,-6.0451
+change1,logistic,diabetes,Potassium,-1.398,-0.8551,1.2082
+change1,logistic,diabetes,Chloride,-1.44,5.9825,-8.0178
+change1,logistic,diabetes,Total CO2,1.74,1.4019,2.4528
+change1,logistic,diabetes,Albumin,-4.42,2.0472,-8.5618
+change1,logistic,diabetes,Total protein,0.36,-1.2379,-0.4474
+change1,logistic,diabetes,Calcium,-2.12,-2.2235,4.8857
+change1,logistic,diabetes,Phosphate,-1.8,-0.3038,0.549
+change1,logistic,diabetes,Urate,2.37,-0.2437,-0.5765
+change1,logistic,diabetes,Cholesterol,-3.21,1.3445,-4.203
+change1,logistic,diabetes,Triglycerides,13.44,-0.137,-1.827
+change1,logistic,diabetes,ALT,-15.46,-0.0366,0.5646
+change1,logistic,diabetes,AST,-18.03,0.0636,-1.1457
+change1,logistic,diabetes,ALP,9.74,0.0858,0.8381
+change1,logistic,hypertension,Glucose,2.41,-0.1432,-0.3443
+change1,logistic,hypertension,Sodium,0.8,-2.9781,-2.3726
+change1,logistic,hypertension,Potassium,-1.398,0.8327,-1.1485
+change1,logistic,hypertension,Chloride,-1.44,4.6244,-6.1859
+change1,logistic,hypertension,Total CO2,1.74,0.4517,0.7892
+change1,logistic,hypertension,Albumin,-4.42,1.7771,-7.3345
+change1,logistic,hypertension,Total protein,0.36,-0.4093,-0.1475
+change1,logistic,hypertension,Calcium,-2.12,-2.3982,5.3649
+change1,logistic,hypertension,Phosphate,-1.8,0.0278,-0.05
+change1,logistic,hypertension,Urate,2.37,-0.7129,-1.6714
+change1,logistic,hypertension,Cholesterol,-3.21,0.5206,-1.6454
+change1,logistic,hypertension,Triglycerides,13.44,-0.0694,-0.9259
+change1,logistic,hypertension,ALT,-15.46,-0.0702,1.0944
+change1,logistic,hypertension,AST,-18.03,0.0354,-0.635
+change1,logistic,hypertension,ALP,9.74,-0.0643,-0.6227
+change1,logistic,kidney,Glucose,2.41,-0.2176,-0.5235
+change1,logistic,kidney,Sodium,0.8,-4.9973,-4.0029
+change1,logistic,kidney,Potassium,-1.398,-2.1459,3.0917
+change1,logistic,kidney,Chloride,-1.44,3.1175,-4.3038
+change1,logistic,kidney,Total CO2,1.74,2.3659,4.1704
+change1,logistic,kidney,Albumin,-4.42,2.828,-11.4622
+change1,logistic,kidney,Total protein,0.36,0.0982,0.0353
+change1,logistic,kidney,Calcium,-2.12,-2.9526,6.6069
+change1,logistic,kidney,Phosphate,-1.8,-0.6189,1.1251
+change1,logistic,kidney,Urate,2.37,-2.4289,-5.6047
+change1,logistic,kidney,Cholesterol,-3.21,0.4711,-1.4958
+change1,logistic,kidney,Triglycerides,13.44,-0.0189,-0.2539
+change1,logistic,kidney,ALT,-15.46,0.3374,-5.0915
+change1,logistic,kidney,AST,-18.03,-0.0612,1.1093
+change1,logistic,kidney,ALP,9.74,-0.086,-0.8351
+change1,boosting,diabetes,Glucose,2.41,-2.3769,-5.7436
+change1,boosting,diabetes,Sodium,0.8,0.115,-0.0215
+change1,boosting,diabetes,Potassium,-1.398,-0.8813,0.8787
+change1,boosting,diabetes,Chloride,-1.44,1.4226,-2.3223
+change1,boosting,diabetes,Total CO2,1.74,0.0,0.0
+change1,boosting,diabetes,Albumin,-4.42,-0.0206,-3.7755
+change1,boosting,diabetes,Total protein,0.36,-0.8169,0.0
+change1,boosting,diabetes,Calcium,-2.12,-1.4078,2.4036
+change1,boosting,diabetes,Phosphate,-1.8,-0.0168,0.8433
+change1,boosting,diabetes,Urate,2.37,-0.0852,-0.3333
+change1,boosting,diabetes,Cholesterol,-3.21,0.9593,-2.977
+change1,boosting,diabetes,Triglycerides,13.44,-0.0911,-1.2149
+change1,boosting,diabetes,ALT,-15.46,0.0016,-0.1047
+change1,boosting,diabetes,AST,-18.03,-0.0002,-6.255
+change1,boosting,diabetes,ALP,9.74,0.0274,0.264
+change1,boosting,hypertension,Glucose,2.41,-0.4335,-1.1782
+change1,boosting,hypertension,Sodium,0.8,-0.0266,-0.0948
+change1,boosting,hypertension,Potassium,-1.398,0.6077,-1.1454
+change1,boosting,hypertension,Chloride,-1.44,1.916,-3.1212
+change1,boosting,hypertension,Total CO2,1.74,0.0,-0.0
+change1,boosting,hypertension,Albumin,-4.42,-0.0018,-5.4782
+change1,boosting,hypertension,Total protein,0.36,-0.2006,-0.0
+change1,boosting,hypertension,Calcium,-2.12,-1.7052,3.2415
+change1,boosting,hypertension,Phosphate,-1.8,0.0036,0.0371
+change1,boosting,hypertension,Urate,2.37,-0.6508,-1.3176
+change1,boosting,hypertension,Cholesterol,-3.21,0.4169,-1.2869
+change1,boosting,hypertension,Triglycerides,13.44,-0.0638,-0.8463
+change1,boosting,hypertension,ALT,-15.46,0.0005,0.9883
+change1,boosting,hypertension,AST,-18.03,0.0009,-1.6096
+change1,boosting,hypertension,ALP,9.74,-0.0789,-0.5191
+change1,boosting,kidney,Glucose,2.41,-0.0578,-0.0524
+change1,boosting,kidney,Sodium,0.8,0.1561,0.0436
+change1,boosting,kidney,Potassium,-1.398,-1.9711,2.7221
+change1,boosting,kidney,Chloride,-1.44,-0.8914,1.0127
+change1,boosting,kidney,Total CO2,1.74,0.0,0.1166
+change1,boosting,kidney,Albumin,-4.42,0.0,-5.9287
+change1,boosting,kidney,Total protein,0.36,0.0387,0.0
+change1,boosting,kidney,Calcium,-2.12,-1.1365,1.4624
+change1,boosting,kidney,Phosphate,-1.8,-0.1762,0.8715
+change1,boosting,kidney,Urate,2.37,-3.0379,-5.3768
+change1,boosting,kidney,Cholesterol,-3.21,0.2437,-0.793
+change1,boosting,kidney,Triglycerides,13.44,-0.05,-0.7582
+change1,boosting,kidney,ALT,-15.46,0.0118,-7.2962
+change1,boosting,kidney,AST,-18.03,0.0174,0.9147
+change1,boosting,kidney,ALP,9.74,-0.0993,-1.0009
+change1,forest,diabetes,Glucose,2.41,-1.6,-4.4604
+change1,forest,diabetes,Sodium,0.8,0.2563,-0.3154
+change1,forest,diabetes,Potassium,-1.398,-0.7342,0.7565
+change1,forest,diabetes,Chloride,-1.44,1.8469,-2.7956
+change1,forest,diabetes,Total CO2,1.74,0.0018,-0.0837
+change1,forest,diabetes,Albumin,-4.42,0.0003,-4.5071
+change1,forest,diabetes,Total protein,0.36,-0.4708,-0.0285
+change1,forest,diabetes,Calcium,-2.12,-0.9984,1.1996
+change1,forest,diabetes,Phosphate,-1.8,-0.0321,0.4512
+change1,forest,diabetes,Urate,2.37,-0.1616,-0.3575
+change1,forest,diabetes,Cholesterol,-3.21,0.8653,-2.7964
+change1,forest,diabetes,Triglycerides,13.44,-0.1269,-1.4909
+change1,forest,diabetes,ALT,-15.46,-0.0022,-0.5133
+change1,forest,diabetes,AST,-18.03,0.0121,-6.6111
+change1,forest,diabetes,ALP,9.74,-0.01,-0.1161
+change1,forest,hypertension,Glucose,2.41,-0.4495,-1.0362
+change1,forest,hypertension,Sodium,0.8,-0.1354,-0.406
+change1,forest,hypertension,Potassium,-1.398,0.4518,-0.6917
+change1,forest,hypertension,Chloride,-1.44,1.7281,-2.6646
+change1,forest,hypertension,Total CO2,1.74,-0.0002,-0.0182
+change1,forest,hypertension,Albumin,-4.42,-0.0015,-5.1657
+change1,forest,hypertension,Total protein,0.36,-0.2287,-0.003
+change1,forest,hypertension,Calcium,-2.12,-1.0002,1.6256
+change1,forest,hypertension,Phosphate,-1.8,-0.0068,0.0358
+change1,forest,hypertension,Urate,2.37,-0.5826,-1.1238
+change1,forest,hypertension,Cholesterol,-3.21,0.3123,-1.0251
+change1,forest,hypertension,Triglycerides,13.44,-0.0803,-0.8749
+change1,forest,hypertension,ALT,-15.46,-0.0053,0.3315
+change1,forest,hypertension,AST,-18.03,0.0013,-1.4462
+change1,forest,hypertension,ALP,9.74,-0.1049,-0.7078
+change1,forest,kidney,Glucose,2.41,-0.0497,-0.2702
+change1,forest,kidney,Sodium,0.8,-0.4659,-1.0397
+change1,forest,kidney,Potassium,-1.398,-1.853,2.3713
+change1,forest,kidney,Chloride,-1.44,-0.6254,0.6602
+change1,forest,kidney,Total CO2,1.74,0.0142,-0.0476
+change1,forest,kidney,Albumin,-4.42,0.017,-7.1989
+change1,forest,kidney,Total protein,0.36,0.2817,0.0119
+change1,forest,kidney,Calcium,-2.12,-0.9548,0.7024
+change1,forest,kidney,Phosphate,-1.8,-0.0512,0.5868
+change1,forest,kidney,Urate,2.37,-2.6164,-4.6416
+change1,forest,kidney,Cholesterol,-3.21,0.2011,-0.6897
+change1,forest,kidney,Triglycerides,13.44,-0.0693,-0.9149
+change1,forest,kidney,ALT,-15.46,0.0359,-6.6557
+change1,forest,kidney,AST,-18.03,-0.0043,-1.8519
+change1,forest,kidney,ALP,9.74,-0.1111,-1.1579
+change1,neural,diabetes,Glucose,2.41,-2.1276,-5.017
+change1,neural,diabetes,Sodium,0.8,-6.2549,-4.9042
+change1,neural,diabetes,Potassium,-1.398,-0.9025,1.2879
+change1,neural,diabetes,Chloride,-1.44,6.1315,-8.2304
+change1,neural,diabetes,Total CO2,1.74,1.3619,2.401
+change1,neural,diabetes,Albumin,-4.42,1.8133,-7.8073
+change1,neural,diabetes,Total protein,0.36,-1.1316,-0.4055
+change1,neural,diabetes,Calcium,-2.12,-2.2775,5.0456
+change1,neural,diabetes,Phosphate,-1.8,-0.3293,0.6041
+change1,neural,diabetes,Urate,2.37,-0.1524,-0.3606
+change1,neural,diabetes,Cholesterol,-3.21,1.2996,-4.1223
+change1,neural,diabetes,Triglycerides,13.44,-0.1232,-1.6133
+change1,neural,diabetes,ALT,-15.46,-0.0737,1.1835
+change1,neural,diabetes,AST,-18.03,0.198,-3.6246
+change1,neural,diabetes,ALP,9.74,0.1068,1.0212
+change1,neural,hypertension,Glucose,2.41,-0.2597,-0.6203
+change1,neural,hypertension,Sodium,0.8,-2.1834,-1.814
+change1,neural,hypertension,Potassium,-1.398,0.7538,-1.1197
+change1,neural,hypertension,Chloride,-1.44,3.6602,-5.3823
+change1,neural,hypertension,Total CO2,1.74,0.3681,0.6225
+change1,neural,hypertension,Albumin,-4.42,1.5414,-7.073
+change1,neural,hypertension,Total protein,0.36,-0.4496,-0.1611
+change1,neural,hypertension,Calcium,-2.12,-2.2332,4.9365
+change1,neural,hypertension,Phosphate,-1.8,-0.014,0.0217
+change1,neural,hypertension,Urate,2.37,-0.622,-1.4749
+change1,neural,hypertension,Cholesterol,-3.21,0.5611,-1.8168
+change1,neural,hypertension,Triglycerides,13.44,-0.0865,-1.1299
+change1,neural,hypertension,ALT,-15.46,-0.0861,1.3866
+change1,neural,hypertension,AST,-18.03,0.0735,-1.3573
+change1,neural,hypertension,ALP,9.74,-0.0552,-0.5465
+change1,neural,kidney,Glucose,2.41,-0.1666,-0.4024
+change1,neural,kidney,Sodium,0.8,-4.416,-3.4843
+change1,neural,kidney,Potassium,-1.398,-2.1138,3.0286
+change1,neural,kidney,Chloride,-1.44,2.7025,-3.7215
+change1,neural,kidney,Total CO2,1.74,2.2255,3.9675
+change1,neural,kidney,Albumin,-4.42,2.8063,-10.9581
+change1,neural,kidney,Total protein,0.36,-0.0519,-0.0154
+change1,neural,kidney,Calcium,-2.12,-2.7157,5.5854
+change1,neural,kidney,Phosphate,-1.8,-0.6129,1.1113
+change1,neural,kidney,Urate,2.37,-2.2875,-5.2672
+change1,neural,kidney,Cholesterol,-3.21,0.4998,-1.591
+change1,neural,kidney,Triglycerides,13.44,-0.0286,-0.319
+change1,neural,kidney,ALT,-15.46,0.4225,-6.3239
+change1,neural,kidney,AST,-18.03,-0.2053,3.8942
+change1,neural,kidney,ALP,9.74,-0.076,-0.7115
+change2,logistic,diabetes,Glucose,4.31,-2.1385,-8.7382
+change2,logistic,diabetes,Sodium,0.6,-8.6815,-5.2972
+change2,logistic,diabetes,Potassium,2.69,-0.2363,-0.6344
+change2,logistic,diabetes,Chloride,-0.8,6.8763,-5.1753
+change2,logistic,diabetes,Total CO2,-7.65,1.1306,-8.2219
+change2,logistic,diabetes,Albumin,1.48,2.2837,3.4004
+change2,logistic,diabetes,Total protein,3.13,-1.1913,-3.678
+change2,logistic,diabetes,Calcium,0.84,-1.841,-1.548
+change2,logistic,diabetes,Phosphate,-2.23,-0.4769,1.072
+change2,logistic,diabetes,Urate,-0.04,-0.0624,0.0025
+change2,logistic,diabetes,Cholesterol,0.61,1.3768,0.8374
+change2,logistic,diabetes,Triglycerides,2.22,-0.1445,-0.3204
+change2,logistic,diabetes,ALT,6.96,-0.1471,-1.0238
+change2,logistic,diabetes,AST,0.59,0.2012,0.1186
+change2,logistic,diabetes,ALP,9.68,0.2355,2.3037
+change2,logistic,hypertension,Glucose,4.31,-0.2359,-1.0081
+change2,logistic,hypertension,Sodium,0.6,-3.0305,-1.8184
+change2,logistic,hypertension,Potassium,2.69,1.1408,3.1303
+change2,logistic,hypertension,Chloride,-0.8,2.5732,-1.9989
+change2,logistic,hypertension,Total CO2,-7.65,0.2016,-1.5217
+change2,logistic,hypertension,Albumin,1.48,1.5887,2.3778
+change2,logistic,hypertension,Total protein,3.13,-0.2985,-0.9288
+change2,logistic,hypertension,Calcium,0.84,-2.6535,-2.2169
+change2,logistic,hypertension,Phosphate,-2.23,-0.0753,0.1683
+change2,logistic,hypertension,Urate,-0.04,-0.6887,0.0277
+change2,logistic,hypertension,Cholesterol,0.61,0.5115,0.312
+change2,logistic,hypertension,Triglycerides,2.22,-0.0554,-0.1229
+change2,logistic,hypertension,ALT,6.96,-0.1068,-0.7393
+change2,logistic,hypertension,AST,0.59,0.1209,0.0713
+change2,logistic,hypertension,ALP,9.68,-0.0492,-0.4749
+change2,logistic,kidney,Glucose,4.31,-0.1973,-0.8468
+change2,logistic,kidney,Sodium,0.6,-0.0139,-0.0116
+change2,logistic,kidney,Potassium,2.69,-1.7721,-4.6672
+change2,logistic,kidney,Chloride,-0.8,-2.6589,2.1836
+change2,logistic,kidney,Total CO2,-7.65,1.4163,-10.0925
+change2,logistic,kidney,Albumin,1.48,2.5677,3.8378
+change2,logistic,kidney,Total protein,3.13,-0.7961,-2.4679
+change2,logistic,kidney,Calcium,0.84,-1.1076,-0.9304
+change2,logistic,kidney,Phosphate,-2.23,-0.876,1.9858
+change2,logistic,kidney,Urate,-0.04,-2.6129,0.106
+change2,logistic,kidney,Cholesterol,0.61,0.4229,0.2578
+change2,logistic,kidney,Triglycerides,2.22,-0.0655,-0.1455
+change2,logistic,kidney,ALT,6.96,0.397,2.7861
+change2,logistic,kidney,AST,0.59,-0.3433,-0.2027
+change2,logistic,kidney,ALP,9.68,-0.1658,-1.5966
+change2,boosting,diabetes,Glucose,4.31,-2.7215,-10.7476
+change2,boosting,diabetes,Sodium,0.6,-0.8353,-0.8966
+change2,boosting,diabetes,Potassium,2.69,0.0,-1.0526
+change2,boosting,diabetes,Chloride,-0.8,2.1032,-2.042
+change2,boosting,diabetes,Total CO2,-7.65,0.0,-1.6882
+change2,boosting,diabetes,Albumin,1.48,0.0,1.4061
+change2,boosting,diabetes,Total protein,3.13,-0.4125,-0.9412
+change2,boosting,diabetes,Calcium,0.84,-1.395,-1.4998
+change2,boosting,diabetes,Phosphate,-2.23,0.0,0.8249
+change2,boosting,diabetes,Urate,-0.04,-0.052,0.0
+change2,boosting,diabetes,Cholesterol,0.61,1.0513,0.6796
+change2,boosting,diabetes,Triglycerides,2.22,-0.1268,-0.3416
+change2,boosting,diabetes,ALT,6.96,-0.0126,-0.0187
+change2,boosting,diabetes,AST,0.59,0.0016,0.0
+change2,boosting,diabetes,ALP,9.68,0.0813,0.5973
+change2,boosting,hypertension,Glucose,4.31,-0.4134,-2.2673
+change2,boosting,hypertension,Sodium,0.6,-0.2158,-0.2853
+change2,boosting,hypertension,Potassium,2.69,-0.0016,1.5001
+change2,boosting,hypertension,Chloride,-0.8,0.3799,-0.7359
+change2,boosting,hypertension,Total CO2,-7.65,0.0,-0.0817
+change2,boosting,hypertension,Albumin,1.48,0.0,1.6488
+change2,boosting,hypertension,Total protein,3.13,-0.203,-0.4562
+change2,boosting,hypertension,Calcium,0.84,-1.8514,-1.9038
+change2,boosting,hypertension,Phosphate,-2.23,0.0019,0.1737
+change2,boosting,hypertension,Urate,-0.04,-0.6905,0.0
+change2,boosting,hypertension,Cholesterol,0.61,0.3776,0.2694
+change2,boosting,hypertension,Triglycerides,2.22,-0.0723,-0.2003
+change2,boosting,hypertension,ALT,6.96,-0.0006,-0.125
+change2,boosting,hypertension,AST,0.59,-0.0009,0.0
+change2,boosting,hypertension,ALP,9.68,-0.0368,-0.3822
+change2,boosting,kidney,Glucose,4.31,0.1787,1.1954
+change2,boosting,kidney,Sodium,0.6,-0.0196,-0.009
+change2,boosting,kidney,Potassium,2.69,-0.0506,-3.3081
+change2,boosting,kidney,Chloride,-0.8,-1.0207,0.8524
+change2,boosting,kidney,Total CO2,-7.65,0.0,-9.7619
+change2,boosting,kidney,Albumin,1.48,0.0,3.1405
+change2,boosting,kidney,Total protein,3.13,-0.433,-1.079
+change2,boosting,kidney,Calcium,0.84,-0.0094,-0.1543
+change2,boosting,kidney,Phosphate,-2.23,-0.004,1.5559
+change2,boosting,kidney,Urate,-0.04,-2.9101,0.0
+change2,boosting,kidney,Cholesterol,0.61,0.2995,0.2419
+change2,boosting,kidney,Triglycerides,2.22,-0.1203,-0.2999
+change2,boosting,kidney,ALT,6.96,0.0064,2.4879
+change2,boosting,kidney,AST,0.59,-0.0179,0.0
+change2,boosting,kidney,ALP,9.68,-0.1472,-1.623
+change2,forest,diabetes,Glucose,4.31,-1.778,-8.9014
+change2,forest,diabetes,Sodium,0.6,-0.3744,-0.6424
+change2,forest,diabetes,Potassium,2.69,-0.0163,-1.0824
+change2,forest,diabetes,Chloride,-0.8,1.7321,-2.0837
+change2,forest,diabetes,Total CO2,-7.65,0.0004,-1.7172
+change2,forest,diabetes,Albumin,1.48,0.0085,1.134
+change2,forest,diabetes,Total protein,3.13,-0.2317,-0.9051
+change2,forest,diabetes,Calcium,0.84,-0.8713,-1.0255
+change2,forest,diabetes,Phosphate,-2.23,-0.0184,0.4436
+change2,forest,diabetes,Urate,-0.04,-0.095,0.0003
+change2,forest,diabetes,Cholesterol,0.61,0.8871,0.5257
+change2,forest,diabetes,Triglycerides,2.22,-0.1525,-0.3267
+change2,forest,diabetes,ALT,6.96,-0.0073,-0.0152
+change2,forest,diabetes,AST,0.59,0.0097,0.0213
+change2,forest,diabetes,ALP,9.68,-0.0006,-0.1002
+change2,forest,hypertension,Glucose,4.31,-0.4992,-2.4532
+change2,forest,hypertension,Sodium,0.6,-0.4039,-0.5493
+change2,forest,hypertension,Potassium,2.69,0.011,1.001
+change2,forest,hypertension,Chloride,-0.8,0.8082,-1.1089
+change2,forest,hypertension,Total CO2,-7.65,-0.0014,-0.2741
+change2,forest,hypertension,Albumin,1.48,0.0061,1.3312
+change2,forest,hypertension,Total protein,3.13,-0.1055,-0.4051
+change2,forest,hypertension,Calcium,0.84,-1.1957,-1.3045
+change2,forest,hypertension,Phosphate,-2.23,-0.0031,0.1497
+change2,forest,hypertension,Urate,-0.04,-0.6448,0.0052
+change2,forest,hypertension,Cholesterol,0.61,0.2949,0.1878
+change2,forest,hypertension,Triglycerides,2.22,-0.0865,-0.1674
+change2,forest,hypertension,ALT,6.96,-0.0023,-0.0011
+change2,forest,hypertension,AST,0.59,0.0068,0.0141
+change2,forest,hypertension,ALP,9.68,-0.0638,-0.5507
+change2,forest,kidney,Glucose,4.31,0.0944,-0.02
+change2,forest,kidney,Sodium,0.6,-0.329,-0.6433
+change2,forest,kidney,Potassium,2.69,-0.1313,-3.9517
+change2,forest,kidney,Chloride,-0.8,-0.7639,0.4274
+change2,forest,kidney,Total CO2,-7.65,0.0092,-7.5083
+change2,forest,kidney,Albumin,1.48,0.023,2.8544
+change2,forest,kidney,Total protein,3.13,0.0793,-0.8064
+change2,forest,kidney,Calcium,0.84,-0.1506,-0.5609
+change2,forest,kidney,Phosphate,-2.23,-0.033,0.6758
+change2,forest,kidney,Urate,-0.04,-2.4747,0.0203
+change2,forest,kidney,Cholesterol,0.61,0.2326,0.1602
+change2,forest,kidney,Triglycerides,2.22,-0.1194,-0.2237
+change2,forest,kidney,ALT,6.96,0.0391,2.1176
+change2,forest,kidney,AST,0.59,-0.0213,-0.0352
+change2,forest,kidney,ALP,9.68,-0.1619,-1.6531
+change2,neural,diabetes,Glucose,4.31,-2.4307,-9.9421
+change2,neural,diabetes,Sodium,0.6,-7.9388,-4.7866
+change2,neural,diabetes,Potassium,2.69,-0.2647,-0.6635
+change2,neural,diabetes,Chloride,-0.8,6.6343,-5.034
+change2,neural,diabetes,Total CO2,-7.65,1.0058,-6.909
+change2,neural,diabetes,Albumin,1.48,2.2962,3.4309
+change2,neural,diabetes,Total protein,3.13,-0.9998,-2.8256
+change2,neural,diabetes,Calcium,0.84,-2.4331,-1.9991
+change2,neural,diabetes,Phosphate,-2.23,-0.4742,1.1055
+change2,neural,diabetes,Urate,-0.04,0.0141,-0.0006
+change2,neural,diabetes,Cholesterol,0.61,1.4084,0.8553
+change2,neural,diabetes,Triglycerides,2.22,-0.2328,-0.5134
+change2,neural,diabetes,ALT,6.96,-0.0817,-0.5596
+change2,neural,diabetes,AST,0.59,0.1544,0.0909
+change2,neural,diabetes,ALP,9.68,0.1768,1.7626
+change2,neural,hypertension,Glucose,4.31,-0.3738,-1.5774
+change2,neural,hypertension,Sodium,0.6,-2.7373,-1.659
+change2,neural,hypertension,Potassium,2.69,1.0099,2.5216
+change2,neural,hypertension,Chloride,-0.8,2.2033,-1.904
+change2,neural,hypertension,Total CO2,-7.65,0.2013,-1.7018
+change2,neural,hypertension,Albumin,1.48,1.4679,2.1863
+change2,neural,hypertension,Total protein,3.13,-0.3133,-0.9382
+change2,neural,hypertension,Calcium,0.84,-2.6292,-2.2058
+change2,neural,hypertension,Phosphate,-2.23,-0.0664,0.1641
+change2,neural,hypertension,Urate,-0.04,-0.6082,0.0244
+change2,neural,hypertension,Cholesterol,0.61,0.5327,0.3241
+change2,neural,hypertension,Triglycerides,2.22,-0.0799,-0.1765
+change2,neural,hypertension,ALT,6.96,-0.0678,-0.4672
+change2,neural,hypertension,AST,0.59,0.1133,0.0668
+change2,neural,hypertension,ALP,9.68,-0.0121,-0.1137
+change2,neural,kidney,Glucose,4.31,-0.2422,-1.0232
+change2,neural,kidney,Sodium,0.6,-0.4513,0.0173
+change2,neural,kidney,Potassium,2.69,-1.8988,-4.8455
+change2,neural,kidney,Chloride,-0.8,-1.122,1.0012
+change2,neural,kidney,Total CO2,-7.65,1.6314,-10.4856
+change2,neural,kidney,Albumin,1.48,3.141,4.746
+change2,neural,kidney,Total protein,3.13,-0.9143,-2.1866
+change2,neural,kidney,Calcium,0.84,-1.4573,-1.1841
+change2,neural,kidney,Phosphate,-2.23,-0.8244,1.9365
+change2,neural,kidney,Urate,-0.04,-2.4595,0.0997
+change2,neural,kidney,Cholesterol,0.61,0.5924,0.3633
+change2,neural,kidney,Triglycerides,2.22,-0.198,-0.4333
+change2,neural,kidney,ALT,6.96,0.4276,3.0126
+change2,neural,kidney,AST,0.59,-0.4709,-0.2778
+change2,neural,kidney,ALP,9.68,-0.2389,-1.9764
