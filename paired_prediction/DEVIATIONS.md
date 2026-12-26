@@ -18,7 +18,11 @@ Recorded 26 December 2026.
 
 **Not done yet**
 
-6. FIB-4 with liver stiffness (needs the NHANES elastography files); calibration plots.
+6. Calibration plots.
+
+## Secondary analysis 6 (FIB-4), completed 26 December 2026
+
+Elastography files were obtained from CDC. Results: `results/fib4.csv`.
 
 ## Exploratory analysis added after the primary results
 
@@ -29,4 +33,6 @@ Recorded 26 December 2026.
 | 2017 | -0.182 | -0.171 (-0.200 to -0.144) | -0.184 (-0.206 to -0.163) | 0.030 (0.019 to 0.053) |
 | 2021 | -0.122 | 0.090 (0.041 to 0.134) | 0.023 (-0.019 to 0.060) | 0.145 (0.103 to 0.184) |
 
-   The unadjusted rise in 2021 is largely explained by population differences. The loss of calibration predicted by the simulation was still not observed. A first version included exam session, which is missing for the whole 2021-2023 cycle; it did not balance the periods (largest standardised difference 1.0) and was replaced. Body weight, income and education are not in the data file and were not adjusted for.
+   The unadjusted rise in 2021 is largely explained by population differences. The loss of calibration predicted by the simulation was still not observed. A first version included exam session, which is missing for the whole 2021-2023 cycle; it did not balance the periods (largest standardised difference 1.0) and was replaced. Body weight, income and education were added in item 8.
+
+8. *Adjustment extended with body mass index, income and education* (`exploratory_population_adjustment.py full`; largest standardised difference after weighting 0.034). Observed ln ratio: 2017 -0.174 (-0.197 to -0.153); 2021 -0.004 (-0.044 to 0.032). Simulated: -0.182 and -0.122. Simulation error: 0.034 (0.020 to 0.056) and 0.118 (0.077 to 0.156). The 2021 error became smaller with each set of adjustments (0.213, 0.145, 0.118), so unmeasured population differences may explain part of what remains.
