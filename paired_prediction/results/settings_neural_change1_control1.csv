@@ -1,0 +1,21 @@
+comparison,outcome,features,logloss,hidden_layer_sizes,alpha
+change1,diabetes,T0,0.33609,"(32, 16)",0.01
+change1,diabetes,LAB,0.22796,"(32, 16)",1.0
+change1,hypertension,T0,0.5373,"(32, 16)",1.0
+change1,hypertension,LAB,0.50102,"(32, 16)",1.0
+change1,kidney,T0,0.18784,"(32, 16)",0.01
+change1,kidney,LAB,0.151,"(32, 16)",1.0
+change1,albuminuria,T0,0.34758,"(32, 16)",0.01
+change1,albuminuria,LAB,0.32645,"(32, 16)",1.0
+change1,anaemia,T0,0.32434,"(32, 16)",0.01
+change1,anaemia,LAB,0.28909,"(32, 16)",1.0
+control1,diabetes,T0,0.32246,"(32, 16)",0.01
+control1,diabetes,LAB,0.23886,"(32, 16)",1.0
+control1,hypertension,T0,0.52552,"(32, 16)",1.0
+control1,hypertension,LAB,0.50119,"(32, 16)",1.0
+control1,kidney,T0,0.19146,"(32, 16)",0.01
+control1,kidney,LAB,0.17807,"(32, 16)",1.0
+control1,albuminuria,T0,0.35378,"(32, 16)",0.01
+control1,albuminuria,LAB,0.35119,"(32, 16)",1.0
+control1,anaemia,T0,0.34439,"(32, 16)",0.01
+control1,anaemia,LAB,0.33187,"(32, 16)",1.0

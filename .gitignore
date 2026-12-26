@@ -3,3 +3,4 @@ res_test/
 figs/
 res_bm/log_*.txt
 __pycache__/
+paired_prediction/predictions/

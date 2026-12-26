@@ -1,0 +1,51 @@
+comparison,outcome,features,logloss,hidden_layer_sizes,alpha
+change1,diabetes,T0,0.37344,"(32, 16)",0.01
+change1,diabetes,LAB,0.236,"(32, 16)",0.01
+change1,hypertension,T0,0.53954,"(32, 16)",0.01
+change1,hypertension,LAB,0.50489,"(16,)",1.0
+change1,kidney,T0,0.38594,"(32, 16)",1.0
+change1,kidney,LAB,0.15389,"(16,)",1.0
+change1,albuminuria,T0,0.41529,"(32, 16)",1.0
+change1,albuminuria,LAB,0.33863,"(32, 16)",0.01
+change1,anaemia,T0,0.56571,"(32, 16)",0.01
+change1,anaemia,LAB,0.29027,"(32, 16)",1.0
+change2,diabetes,T0,0.47167,"(32, 16)",1.0
+change2,diabetes,LAB,0.25385,"(32, 16)",0.01
+change2,hypertension,T0,0.56299,"(32, 16)",0.01
+change2,hypertension,LAB,0.51869,"(32, 16)",1.0
+change2,kidney,T0,0.52438,"(32, 16)",0.01
+change2,kidney,LAB,0.18343,"(32, 16)",1.0
+change2,albuminuria,T0,0.55811,"(16,)",1.0
+change2,albuminuria,LAB,0.37426,"(16,)",1.0
+change2,anaemia,T0,0.54896,"(32, 16)",0.01
+change2,anaemia,LAB,0.2897,"(32, 16)",1.0
+control1,diabetes,T0,0.47291,"(32, 16)",0.01
+control1,diabetes,LAB,0.2435,"(32, 16)",1.0
+control1,hypertension,T0,0.56109,"(32, 16)",0.01
+control1,hypertension,LAB,0.50677,"(32, 16)",0.01
+control1,kidney,T0,0.41277,"(32, 16)",0.01
+control1,kidney,LAB,0.19032,"(32, 16)",1.0
+control1,albuminuria,T0,0.473,"(32, 16)",1.0
+control1,albuminuria,LAB,0.38923,"(16,)",1.0
+control1,anaemia,T0,0.57713,"(32, 16)",0.01
+control1,anaemia,LAB,0.35261,"(32, 16)",0.01
+control2,diabetes,T0,0.45383,"(32, 16)",0.01
+control2,diabetes,LAB,0.22535,"(32, 16)",0.01
+control2,hypertension,T0,0.54435,"(32, 16)",0.01
+control2,hypertension,LAB,0.50225,"(32, 16)",1.0
+control2,kidney,T0,0.40128,"(32, 16)",0.01
+control2,kidney,LAB,0.16123,"(32, 16)",1.0
+control2,albuminuria,T0,0.46082,"(32, 16)",0.01
+control2,albuminuria,LAB,0.35111,"(16,)",1.0
+control2,anaemia,T0,0.44234,"(32, 16)",0.01
+control2,anaemia,LAB,0.31415,"(16,)",1.0
+cumulative,diabetes,T0,0.37344,"(32, 16)",0.01
+cumulative,diabetes,LAB,0.236,"(32, 16)",0.01
+cumulative,hypertension,T0,0.53954,"(32, 16)",0.01
+cumulative,hypertension,LAB,0.50489,"(16,)",1.0
+cumulative,kidney,T0,0.38594,"(32, 16)",1.0
+cumulative,kidney,LAB,0.15389,"(16,)",1.0
+cumulative,albuminuria,T0,0.41529,"(32, 16)",1.0
+cumulative,albuminuria,LAB,0.33863,"(32, 16)",0.01
+cumulative,anaemia,T0,0.56571,"(32, 16)",0.01
+cumulative,anaemia,LAB,0.29027,"(32, 16)",1.0
