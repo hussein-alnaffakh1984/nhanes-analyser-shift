@@ -40,6 +40,7 @@ for c, k in (("change1", 1), ("change2", 2)):
         R_ = [res[ks.index(x)] for x in kk]
         for w in ("none", "paired"):
             a = np.array([r[w] for r, _ in R_]); rows.append(dict(comparison=c, outcome=nm, correction=w, n=0, mean_abs_ln_OE=ev.s(np.abs(a).mean(0)), geometric_mean_OE="%.3f" % np.exp(a[:, 0].mean())))
+        rows.append(dict(comparison=c, outcome=nm, correction="none minus paired", n=0, mean_abs_ln_OE=ev.s(np.mean([np.abs(r["none"]) - np.abs(r["paired"]) for r, _ in R_], 0))))
         for s in NS:
             e = np.array([L[s] for _, L in R_]); x = np.abs(e[:, :, 0]).mean(0); y0 = np.abs(e[:, :, 1]).mean(0); q = np.percentile(x, [2.5, 97.5])
             rows.append(dict(comparison=c, outcome=nm, correction="local", n=s, mean_abs_ln_OE="%.3f (%.3f to %.3f)" % (x.mean(), *q), geometric_mean_OE="%.3f" % np.exp(e[:, :, 0].mean()), better_than_none_pct=round(100 * np.mean(np.abs(e[:, :, 0]) < np.abs(e[:, :, 1])), 1)))

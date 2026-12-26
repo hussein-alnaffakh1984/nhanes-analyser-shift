@@ -4,8 +4,8 @@ Code and derived data for the manuscript *"Analytical bias and the calibration o
 
 ## Current study: `paired_prediction/`
 *"Can paired-sample comparisons predict how a laboratory analyser change affects clinical prediction models?"* All files of this study are in `paired_prediction/`:
-`ANALYSIS_PLAN.md` (posted before the models were fitted), `DEVIATIONS.md`, `fit_models.py`, `evaluate.py`, `exploratory_population_adjustment.py`, `prepare_participant_extra.py`, `fib4.py`, `independent_check.py`, `figures.py`, `results/` and `figures/`.
-Run order from the repository root: `fit_models.py logistic|boosting|forest|neural`, `evaluate.py`, `exploratory_population_adjustment.py` (then again with `full`), `fib4.py`, `figures.py`.
+`ANALYSIS_PLAN.md` (posted before the models were fitted), `DEVIATIONS.md`, `fit_models.py`, `evaluate.py`, `exploratory_population_adjustment.py`, `exploratory_source.py`, `exploratory_correction.py`, `prepare_participant_extra.py`, `fib4.py`, `independent_check.py`, `figures.py`, `results/` and `figures/`.
+Run order from the repository root: `fit_models.py logistic|boosting|forest|neural`, `evaluate.py`, `exploratory_population_adjustment.py` (then again with `full`), `exploratory_source.py`, `exploratory_correction.py`, `fib4.py`, `figures.py`.
 
 The sections below describe an earlier manuscript.
 

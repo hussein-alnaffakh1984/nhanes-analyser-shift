@@ -1,0 +1,23 @@
+comparison,quantity,value,ratio
+change1,"mean ln ratio, paired",-0.182 (-0.185 to -0.180),0.833 (0.831 to 0.836)
+change1,"mean ln ratio, population",-0.153 (-0.169 to -0.142),0.858 (0.844 to 0.868)
+change1,"mean ln ratio, observed",-0.174 (-0.197 to -0.154),0.840 (0.821 to 0.857)
+change1,"error, paired-sample differences",0.034 (0.019 to 0.055),
+change1,"error, population changes",0.023 (0.015 to 0.042),
+change1,"error, no change",0.174 (0.154 to 0.197),
+change1,error reduction,0.010 (-0.005 to 0.022),
+change1,"split halves: mean error, population changes",0.035 (range 0.019 to 0.055),
+change1,"split halves: mean error, paired-sample differences",0.036 (range 0.017 to 0.054),
+change1,split halves: population changes closer,14 of 20,
+change1,"split halves: mean ln ratio, simulated / observed",-0.155 / -0.174,
+change2,"mean ln ratio, paired",-0.122 (-0.126 to -0.118),0.885 (0.881 to 0.888)
+change2,"mean ln ratio, population",-0.025 (-0.050 to 0.001),0.975 (0.951 to 1.001)
+change2,"mean ln ratio, observed",-0.004 (-0.041 to 0.031),0.996 (0.960 to 1.032)
+change2,"error, paired-sample differences",0.118 (0.081 to 0.155),
+change2,"error, population changes",0.023 (0.010 to 0.042),
+change2,"error, no change",0.031 (0.017 to 0.054),
+change2,error reduction,0.095 (0.063 to 0.124),
+change2,"split halves: mean error, population changes",0.043 (range 0.016 to 0.101),
+change2,"split halves: mean error, paired-sample differences",0.118 (range 0.068 to 0.166),
+change2,split halves: population changes closer,20 of 20,
+change2,"split halves: mean ln ratio, simulated / observed",-0.024 / -0.004,
